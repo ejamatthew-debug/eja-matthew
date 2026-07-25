@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eja Matthew Eja — Logistics &amp; Supply Chain Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12233D;
+    --ink-soft:#3D5A73;
+    --paper:#F6F4EF;
+    --paper-raised:#FFFFFF;
+    --amber:#C97A2B;
+    --amber-soft:#EFD9B8;
+    --slate:#5B6472;
+    --line:#DAD5C8;
+    --route:#C8BFA8;
+    --tag-oil:#8A5A2B;
+    --tag-oil-bg:#F1E3D0;
+    --tag-uk:#2C4A63;
+    --tag-uk-bg:#DCE6EC;
+    --tag-sec:#4A4640;
+    --tag-sec-bg:#E7E2D8;
+    --max:960px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--slate);
+    font-family:'IBM Plex Sans', sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    color:var(--ink);
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  a{color:var(--ink);}
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+
+  :focus-visible{outline:2px solid var(--amber); outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(246,244,239,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:56px;
+  }
+  nav .brand{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    letter-spacing:0.06em;
+    color:var(--ink);
+    font-weight:500;
+  }
+  nav ul{
+    list-style:none; display:flex; gap:22px; margin:0; padding:0;
+  }
+  nav ul li a{
+    text-decoration:none;
+    font-size:13px;
+    color:var(--ink-soft);
+    letter-spacing:0.02em;
+    transition:color 0.15s ease;
+  }
+  nav ul li a:hover{color:var(--amber);}
+  @media (max-width:640px){
+    nav ul{gap:14px;}
+    nav ul li:nth-child(3), nav ul li:nth-child(5){display:none;}
+  }
+
+  /* ---------- HERO ---------- */
+  header.hero{
+    padding:88px 0 64px;
+    border-bottom:1px solid var(--line);
+    position:relative;
+    overflow:hidden;
+  }
+  header.hero .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--amber);
+    margin-bottom:18px;
+    display:flex; align-items:center; gap:10px;
+  }
+  header.hero .eyebrow::before{
+    content:"";
+    width:22px; height:1px; background:var(--amber);
+    display:inline-block;
+  }
+  header.hero h1{
+    font-size:clamp(38px, 6vw, 64px);
+    font-weight:600;
+    line-height:1.02;
+  }
+  header.hero .role{
+    margin-top:14px;
+    font-size:clamp(16px,2.4vw,20px);
+    color:var(--ink-soft);
+    font-style:italic;
+    font-family:'Fraunces', serif;
+    font-weight:400;
+  }
+  header.hero .lede{
+    margin-top:22px;
+    max-width:60ch;
+    font-size:16.5px;
+    color:var(--slate);
+  }
+
+  .manifest-strip{
+    margin-top:38px;
+    display:flex; flex-wrap:wrap; gap:0;
+    border:1px solid var(--line);
+    background:var(--paper-raised);
+    border-radius:3px;
+    overflow:hidden;
+  }
+  .manifest-strip a, .manifest-strip span{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    padding:12px 18px;
+    color:var(--ink-soft);
+    text-decoration:none;
+    border-right:1px solid var(--line);
+    display:flex; align-items:center; gap:8px;
+  }
+  .manifest-strip a:last-child, .manifest-strip span:last-child{border-right:none;}
+  .manifest-strip a:hover{color:var(--amber); background:#FBF7EF;}
+  .manifest-strip .lbl{color:var(--route); font-size:10px; letter-spacing:0.08em;}
+
+  /* ---------- SECTION SCAFFOLD ---------- */
+  section{padding:56px 0;}
+  section + section{border-top:1px solid var(--line);}
+  .section-head{
+    display:grid;
+    grid-template-columns:200px 1fr;
+    gap:32px;
+    margin-bottom:30px;
+  }
+  .section-head .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--amber);
+    padding-top:4px;
+  }
+  .section-head h2{
+    font-size:clamp(24px,3vw,30px);
+    font-weight:500;
+  }
+  .section-body{
+    display:grid;
+    grid-template-columns:200px 1fr;
+    gap:32px;
+  }
+  .section-body .filler{}
+  @media (max-width:700px){
+    .section-head, .section-body{grid-template-columns:1fr;}
+    .section-head .eyebrow{padding-top:0;}
+  }
+
+  /* ---------- PROFILE ---------- */
+  #profile p{max-width:66ch; font-size:16px;}
+
+  /* ---------- RESEARCH INTERESTS ---------- */
+  .interest-primary{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-left:3px solid var(--amber);
+    border-radius:2px;
+    padding:18px 20px;
+    margin-bottom:18px;
+    max-width:66ch;
+  }
+  .interest-primary .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--amber);
+    display:block;
+    margin-bottom:6px;
+  }
+  .interest-primary p{margin:0; color:var(--ink); font-size:16px;}
+  .interest-list{
+    list-style:none; padding:0; margin:0;
+    display:flex; flex-wrap:wrap; gap:9px;
+    max-width:66ch;
+  }
+  .interest-list li{
+    font-size:13px;
+    padding:7px 13px;
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:14px;
+    color:var(--ink-soft);
+  }
+
+  /* ---------- CAREER ROUTE (signature element) ---------- */
+  #experience .section-body{display:block;}
+  .route-caption{
+    font-size:13.5px; color:var(--ink-soft); margin:-8px 0 34px 0; max-width:56ch;
+  }
+  .route{
+    position:relative;
+    margin-left:6px;
+    padding-left:34px;
+    border-left:2px solid var(--route);
+  }
+  .stop{
+    position:relative;
+    padding-bottom:38px;
+  }
+  .stop:last-child{padding-bottom:4px;}
+  .stop::before{
+    content:"";
+    position:absolute;
+    left:-41px;
+    top:4px;
+    width:11px; height:11px;
+    background:var(--paper);
+    border:2px solid var(--amber);
+    border-radius:2px;
+    transform:rotate(45deg);
+  }
+  .stop-head{
+    display:flex; flex-wrap:wrap; align-items:baseline; gap:10px 14px;
+    margin-bottom:6px;
+  }
+  .stop-code{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px; color:var(--route);
+    letter-spacing:0.06em;
+  }
+  .stop-date{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px; color:var(--amber);
+  }
+  .stop h3{
+    font-size:19px; font-weight:500; display:inline;
+  }
+  .stop .org{
+    display:block;
+    font-size:14px; color:var(--ink-soft); font-style:italic;
+    font-family:'Fraunces', serif;
+    margin-top:2px;
+  }
+  .stop ul{
+    margin:10px 0 0; padding-left:18px;
+    font-size:14.5px;
+  }
+  .stop ul li{margin-bottom:5px;}
+  .sector-tag{
+    display:inline-block;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10px;
+    letter-spacing:0.06em;
+    padding:3px 8px;
+    border-radius:10px;
+    margin-top:10px;
+  }
+  .tag-oil{background:var(--tag-oil-bg); color:var(--tag-oil);}
+  .tag-uk{background:var(--tag-uk-bg); color:var(--tag-uk);}
+  .tag-sec{background:var(--tag-sec-bg); color:var(--tag-sec);}
+
+  /* ---------- EDUCATION ---------- */
+  .edu-item{margin-bottom:22px; max-width:66ch;}
+  .edu-item:last-child{margin-bottom:0;}
+  .edu-item h3{font-size:17px; font-weight:500;}
+  .edu-item .meta{font-size:13.5px; color:var(--ink-soft); margin-top:3px;}
+  .edu-item .status{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px; color:var(--amber);
+    margin-left:8px;
+  }
+
+  /* ---------- PUBLICATIONS ---------- */
+  .pub{
+    padding:14px 0;
+    border-bottom:1px solid var(--line);
+    font-size:14.5px;
+    max-width:70ch;
+  }
+  .pub:last-child{border-bottom:none; padding-bottom:0;}
+  .pub .year{
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--amber);
+    font-size:12.5px;
+    margin-right:8px;
+  }
+  .pub a{color:var(--ink-soft); text-decoration:underline; text-decoration-color:var(--line);}
+
+  /* ---------- SKILLS ---------- */
+  #skills p{max-width:66ch; font-size:15.5px; margin-bottom:20px;}
+  .skill-cloud{list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:9px; max-width:66ch;}
+  .skill-cloud li{
+    font-size:13px; padding:7px 13px;
+    background:var(--paper-raised); border:1px solid var(--line); border-radius:3px;
+    color:var(--ink-soft);
+    font-family:'IBM Plex Mono', monospace;
+  }
+
+  /* ---------- CERTIFICATIONS ---------- */
+  .cert-cols{display:grid; grid-template-columns:1fr 1fr; gap:36px;}
+  @media (max-width:700px){.cert-cols{grid-template-columns:1fr;}}
+  .cert-cols h4{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px; letter-spacing:0.1em; text-transform:uppercase;
+    color:var(--ink-soft); margin-bottom:12px;
+  }
+  .cert-cols ul{list-style:none; padding:0; margin:0;}
+  .cert-cols li{
+    font-size:14px; padding:9px 0; border-bottom:1px solid var(--line);
+    display:flex; justify-content:space-between; gap:12px;
+  }
+  .cert-cols li:last-child{border-bottom:none;}
+  .cert-cols li .yr{font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--amber); white-space:nowrap;}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    padding:50px 0 60px;
+    border-top:1px solid var(--line);
+  }
+  footer .foot-grid{
+    display:grid; grid-template-columns:1fr 1fr;
+    gap:24px;
+    font-size:13.5px;
+    color:var(--ink-soft);
+  }
+  @media (max-width:600px){footer .foot-grid{grid-template-columns:1fr;}}
+  footer .foot-grid h4{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px; letter-spacing:0.1em; text-transform:uppercase;
+    color:var(--route); margin-bottom:8px; font-weight:500;
+  }
+  footer .copyline{
+    margin-top:40px; font-family:'IBM Plex Mono', monospace;
+    font-size:11px; color:var(--route);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="brand">E.M.EJA</span>
+    <ul>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Logistics &amp; Supply Chain — DBA Applicant</div>
+    <h1>Eja Matthew Eja</h1>
+    <p class="role">Sixteen years moving product across depots, forecourts and warehouse floors — now moving toward the research bench.</p>
+    <p class="lede">Currently completing an MSc by Research in International Business at the University of Gloucestershire, examining cultural dynamics in contemporary Nigerian organisations. Seeking a Doctor of Business Administration to deepen scholarly contribution to cross-cultural management and logistics optimisation in emerging economies.</p>
+
+    <div class="manifest-strip">
+      <a href="tel:+4407378482238"><span class="lbl">TEL</span> +44 07378 482238</a>
+      <a href="mailto:ejamatthew@gmail.com"><span class="lbl">MAIL</span> ejamatthew@gmail.com</a>
+      <span><span class="lbl">BASE</span> United Kingdom</span>
+      <span><span class="lbl">NATL</span> Nigerian</span>
+    </div>
+  </div>
+</header>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">01 — Profile</span>
+      <h2>Professional profile</h2>
+    </div>
+    <div class="section-body">
+      <div class="filler"></div>
+      <p>Experienced logistics and supply chain professional with over 16 years of progressive experience spanning petroleum downstream operations, retail logistics management, and UK warehouse operations. Holds four peer-reviewed publications in logistics, oil and gas management, and socio-economic development. Demonstrates strong leadership capability in managing multi-site teams, driving operational performance improvements, and implementing data-driven solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">02 — Research</span>
+      <h2>Research interests</h2>
+    </div>
+    <div class="section-body">
+      <div class="filler"></div>
+      <div>
+        <div class="interest-primary">
+          <span class="tag">Primary focus</span>
+          <p>Evaluation of Hofstede's Cultural Dimensions within the modern Nigerian workforce.</p>
+        </div>
+        <ul class="interest-list">
+          <li>Cross-cultural management &amp; organisational behaviour</li>
+          <li>Logistics optimisation in developing economies</li>
+          <li>Supply chain risk management &amp; loss minimisation</li>
+          <li>Sustainable logistics practices</li>
+          <li>Retail downstream petroleum distribution</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">03 — Experience</span>
+      <h2>Career route</h2>
+    </div>
+    <div class="section-body">
+      <p class="route-caption">Eighteen years, two countries, four sectors — read chronologically, start to present.</p>
+
+      <div class="route">
+
+        <div class="stop">
+          <div class="stop-head">
+            <span class="stop-code mono">RT-01</span>
+            <h3>Detective II</h3>
+            <span class="stop-date">2004 – 2008</span>
+          </div>
+          <span class="org">Department of State Services, Nigeria</span>
+          <ul>
+            <li>Conducted intelligence gathering and security operations at national level.</li>
+            <li>Provided VIP protection and threat assessment in high-security environments.</li>
+          </ul>
+          <span class="sector-tag tag-sec">SECURITY &amp; INTELLIGENCE</span>
+        </div>
+
+        <div class="stop">
+          <div class="stop-head">
+            <span class="stop-code mono">RT-02</span>
+            <h3>Depot Operations Technician</h3>
+            <span class="stop-date">2008 – 2016</span>
+          </div>
+          <span class="org">Northwest Petroleum &amp; Gas Co. Ltd, Nigeria</span>
+          <ul>
+            <li>Handled bulk product loading, stock monitoring, and day-to-day depot operations across an 8-year tenure.</li>
+            <li>Maintained strict safety protocols and operational procedures in a high-risk petroleum environment.</li>
+          </ul>
+          <span class="sector-tag tag-oil">OIL &amp; GAS — DOWNSTREAM</span>
+        </div>
+
+        <div class="stop">
+          <div class="stop-head">
+            <span class="stop-code mono">RT-03</span>
+            <h3>Station Head — Retail Outlet</h3>
+            <span class="stop-date">2016 – 2020</span>
+          </div>
+          <span class="org">Northwest Petroleum &amp; Gas Co. Ltd, Nigeria</span>
+          <ul>
+            <li>Managed full daily operations of a petroleum retail outlet including staffing, stock management, and regulatory compliance.</li>
+            <li>Maintained high customer satisfaction ratings and ensured strict adherence to operational safety standards.</li>
+          </ul>
+          <span class="sector-tag tag-oil">OIL &amp; GAS — RETAIL</span>
+        </div>
+
+        <div class="stop">
+          <div class="stop-head">
+            <span class="stop-code mono">RT-04</span>
+            <h3>Retail Regional Head — Southwest Region</h3>
+            <span class="stop-date">2020 – 2023</span>
+          </div>
+          <span class="org">Northwest Petroleum &amp; Gas Co. Ltd, Nigeria</span>
+          <ul>
+            <li>Led regional retail operations across multiple outlets, driving measurable improvements in profitability and operational efficiency.</li>
+            <li>Supervised, trained, and performance-managed staff teams to meet commercial and compliance targets.</li>
+            <li>Designed and implemented strategic sales and distribution processes that reduced operational bottlenecks.</li>
+          </ul>
+          <span class="sector-tag tag-oil">OIL &amp; GAS — REGIONAL</span>
+        </div>
+
+        <div class="stop">
+          <div class="stop-head">
+            <span class="stop-code mono">RT-05</span>
+            <h3>Retail Logistics Supervisor</h3>
+            <span class="stop-date">2023 – Jan 2025</span>
+          </div>
+          <span class="org">Northwest Petroleum &amp; Gas Co. Ltd, Nigeria</span>
+          <ul>
+            <li>Managed end-to-end logistics operations from depot to retail outlets, overseeing a network of multiple distribution points.</li>
+            <li>Achieved zero in-transit product losses through rigorous monitoring, coordination, and process discipline.</li>
+            <li>Delivered market intelligence reports to senior management to support strategic distribution decisions.</li>
+          </ul>
+          <span class="sector-tag tag-oil">OIL &amp; GAS — LOGISTICS</span>
+        </div>
+
+        <div class="stop">
+          <div class="stop-head">
+            <span class="stop-code mono">RT-06</span>
+            <h3>Warehouse Operative</h3>
+            <span class="stop-date">Feb – Mar 2025</span>
+          </div>
+          <span class="org">DX Delivery, Willenhall, United Kingdom</span>
+          <ul>
+            <li>Executed accurate order picking and goods handling across inbound and outbound logistics operations.</li>
+            <li>Maintained a clean, safe, and compliance-focused work environment.</li>
+          </ul>
+          <span class="sector-tag tag-uk">UK LOGISTICS</span>
+        </div>
+
+        <div class="stop">
+          <div class="stop-head">
+            <span class="stop-code mono">RT-07</span>
+            <h3>Warehouse Operative</h3>
+            <span class="stop-date">Mar 2025</span>
+          </div>
+          <span class="org">Arena.Online, Droitwich, United Kingdom</span>
+          <ul>
+            <li>Performed order picking, packing, and shipment preparation with high accuracy.</li>
+            <li>Maintained quality control and ensured compliance with warehouse procedures.</li>
+          </ul>
+          <span class="sector-tag tag-uk">UK LOGISTICS</span>
+        </div>
+
+        <div class="stop">
+          <div class="stop-head">
+            <span class="stop-code mono">RT-08</span>
+            <h3>Warehouse Operative</h3>
+            <span class="stop-date">Apr 2025 – Present</span>
+          </div>
+          <span class="org">Yodel, Willenhall, United Kingdom</span>
+          <ul>
+            <li>Manages parcel sorting, scanning, and dispatch operations in a high-volume, fast-paced distribution centre.</li>
+            <li>Maintains inventory accuracy using handheld tracking systems, contributing to consistent fulfilment targets.</li>
+            <li>Ensures timely loading and unloading of goods in full compliance with health and safety standards.</li>
+          </ul>
+          <span class="sector-tag tag-uk">UK LOGISTICS — CURRENT</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">04 — Education</span>
+      <h2>Education</h2>
+    </div>
+    <div class="section-body">
+      <div class="filler"></div>
+      <div>
+        <div class="edu-item">
+          <h3>MSc by Research, International Business <span class="status">IN PROGRESS — EXP. JAN 2027</span></h3>
+          <div class="meta">University of Gloucestershire, United Kingdom</div>
+        </div>
+        <div class="edu-item">
+          <h3>Master of Business Administration (MBA)</h3>
+          <div class="meta">Cross River University of Technology, Calabar, Nigeria — Graduated 2017</div>
+        </div>
+        <div class="edu-item">
+          <h3>Higher National Diploma (HND), Accountancy</h3>
+          <div class="meta">The Polytechnic Calabar, Nigeria — Graduated 2001</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">05 — Publications</span>
+      <h2>Academic publications</h2>
+    </div>
+    <div class="section-body">
+      <div class="filler"></div>
+      <div>
+        <div class="pub"><span class="year mono">2025</span>Eja, E. M. The transforming impacts of sustainable logistic practices in developed and developing countries. <em>International Journal of Advanced Multidisciplinary Research and Educational Development.</em></div>
+        <div class="pub"><span class="year mono">2025</span>Eja, E., Enya, M. N., &amp; Eja, K. Comparison between analog system and digital technology in the management of oil and gas in Nigeria. <em>Global Journal of Social Sciences</em>, 24(3).</div>
+        <div class="pub"><span class="year mono">2025</span>Eja, E., Leo, M. E., &amp; Eja, K. Fuel scarcity in the downstream sector of oil and gas industry in Nigeria. <em>Global Journal of Social Sciences</em>, 24(3). <a href="https://doi.org/10.4314/gjss.v24i3.9" target="_blank" rel="noopener">doi.org/10.4314/gjss.v24i3.9</a></div>
+        <div class="pub"><span class="year mono">2026</span>Martin, E. L., Eja, E. M., &amp; Eja, O. M. Impact of unregulated food price on socio-economic classes in Cross River State, Nigeria. <em>International Journal of Advanced Multidisciplinary Research and Educational Development.</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">06 — Skills</span>
+      <h2>Key skills</h2>
+    </div>
+    <div class="section-body">
+      <div class="filler"></div>
+      <div>
+        <p>Core competencies in logistics and supply chain management, inventory control, and warehouse operations, underpinned by over 16 years of hands-on industry experience across the UK and Nigeria — with a developing specialism in cross-cultural management and academic research.</p>
+        <ul class="skill-cloud">
+          <li>Supply Chain Management</li>
+          <li>Inventory Control</li>
+          <li>Warehouse Operations</li>
+          <li>Data Analysis</li>
+          <li>Team Leadership</li>
+          <li>Stakeholder Engagement</li>
+          <li>Health &amp; Safety Compliance</li>
+          <li>Cross-Cultural Management</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">07 — Certifications</span>
+      <h2>Professional certifications</h2>
+    </div>
+    <div class="section-body">
+      <div class="filler"></div>
+      <div class="cert-cols">
+        <div>
+          <h4>Recent &amp; relevant</h4>
+          <ul>
+            <li>Warehouse Management &amp; Safety — Reed Courses <span class="yr">2025</span></li>
+            <li>Data Analysis Certification — Labano Academy <span class="yr">2024</span></li>
+            <li>Diploma in Transport &amp; Logistics — Uniathena <span class="yr">2024</span></li>
+            <li>Inventory, Logistics &amp; Distribution Management — LCCI <span class="yr">2023</span></li>
+            <li>Supply Chain Network Design — Metropolitan School of Business Management <span class="yr">2023</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Earlier certifications</h4>
+          <ul>
+            <li>Professional Presence Certification — JSK Etiquette Consortium <span class="yr">2015</span></li>
+            <li>Terminal &amp; Retail Operations Excellence — Saga Global <span class="yr">2014</span></li>
+            <li>First Aid &amp; Safety Certification — International First Aid Society <span class="yr">2014</span></li>
+            <li>Customer Service &amp; Complaint Handling — IBFCAgusto <span class="yr">2013</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Contact</h4>
+        <div>+44 07378 482238</div>
+        <div><a href="mailto:ejamatthew@gmail.com">ejamatthew@gmail.com</a></div>
+        <div>United Kingdom</div>
+      </div>
+      <div>
+        <h4>Additional information</h4>
+        <div>Nationality: Nigerian</div>
+        <div>Languages: English (Fluent)</div>
+        <div>References available on request</div>
+      </div>
+    </div>
+    <div class="copyline">EJA MATTHEW EJA — LAST UPDATED JUL 2026</div>
+  </div>
+</footer>
+
+</body>
+</html>
